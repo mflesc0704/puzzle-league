@@ -4366,15 +4366,7 @@
 "mitch": "0:44"
 }
 },
-"_gaps": [
-{
-"day": "2026-11-18",
-"game": "Zip",
-"player": "andrew",
-"slug": "zip",
-"today": false
-}
-],
+"_gaps": [],
 "_self": {
 "2026-11-08": {
 "queens": [
