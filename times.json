@@ -4544,34 +4544,34 @@
 "2026-11-28": {
 "mini-sudoku": {
 "kyle": "1:05",
-"matt": "1:23",
+"matt": "4:23",
 "mitch": "1:29"
 },
 "patches": {
 "kyle": "0:16",
-"matt": "0:12"
+"matt": "3:12"
 },
 "queens": {
 "kyle": "1:56",
-"matt": "0:12",
+"matt": "3:12",
 "mitch": "1:12"
 },
 "sumbreak": {
 "kyle": "0:11",
-"matt": "0:13"
+"matt": "2:58"
 },
 "tango": {
 "kyle": "0:55",
-"matt": "0:27",
+"matt": "3:27",
 "mitch": "0:45"
 },
 "wend": {
 "kyle": "0:23",
-"matt": "0:24"
+"matt": "3:24"
 },
 "zip": {
 "kyle": "0:22",
-"matt": "0:05"
+"matt": "3:05"
 }
 },
 "_gaps": [
