@@ -4654,20 +4654,6 @@
 },
 "_gaps": [
 {
-"day": "2026-11-24",
-"game": "Zip",
-"player": "kyle",
-"slug": "zip",
-"today": false
-},
-{
-"day": "2026-11-24",
-"game": "Wend",
-"player": "kyle",
-"slug": "wend",
-"today": false
-},
-{
 "day": "2026-11-26",
 "game": "Wend",
 "player": "matt",
