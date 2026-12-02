@@ -4655,32 +4655,32 @@
 "2026-12-01": {
 "mini-sudoku": {
 "kyle": "1:14",
-"matt": "4:01",
+"matt": "0:51",
 "mitch": "0:51"
 },
 "patches": {
 "kyle": "0:10",
-"matt": "3:17",
+"matt": "0:08",
 "mitch": "0:17"
 },
 "queens": {
 "kyle": "0:15",
-"matt": "3:17",
+"matt": "0:19",
 "mitch": "0:32"
 },
 "sumbreak": {
 "kyle": "0:04",
-"matt": "2:53",
+"matt": "0:15",
 "mitch": "0:11"
 },
 "tango": {
 "kyle": "0:24",
-"matt": "3:24",
+"matt": "0:31",
 "mitch": "0:27"
 },
 "wend": {
 "kyle": "0:05",
-"matt": "3:11",
+"matt": "0:13",
 "mitch": "0:30"
 },
 "zip": {
