@@ -4726,15 +4726,44 @@
 "mitch": "0:10"
 }
 },
-"_gaps": [
-{
-"day": "2026-11-26",
-"game": "Wend",
-"player": "matt",
-"slug": "wend",
-"today": false
+"2026-12-03": {
+"mini-sudoku": {
+"kyle": "0:43",
+"matt": "1:19",
+"mitch": "1:10"
+},
+"patches": {
+"kyle": "0:28",
+"matt": "0:08",
+"mitch": "0:18"
+},
+"queens": {
+"kyle": "0:46",
+"matt": "0:24",
+"mitch": "0:54"
+},
+"sumbreak": {
+"kyle": "0:07",
+"matt": "0:46",
+"mitch": "0:11"
+},
+"tango": {
+"kyle": "0:48",
+"matt": "0:33",
+"mitch": "0:36"
+},
+"wend": {
+"kyle": "0:18",
+"matt": "0:39",
+"mitch": "0:34"
+},
+"zip": {
+"kyle": "0:09",
+"matt": "0:06",
+"mitch": "0:07"
 }
-],
+},
+"_gaps": [],
 "_self": {
 "2026-11-08": {
 "queens": [
