@@ -4763,7 +4763,75 @@
 "mitch": "0:07"
 }
 },
-"_gaps": [],
+"2026-12-04": {
+"mini-sudoku": {
+"kyle": "0:58",
+"matt": "1:43"
+},
+"patches": {
+"kyle": "0:28",
+"matt": "0:19"
+},
+"queens": {
+"kyle": "0:45",
+"matt": "0:39"
+},
+"sumbreak": {
+"kyle": "0:09",
+"matt": "0:05"
+},
+"tango": {
+"kyle": "0:34",
+"matt": "0:34",
+"mitch": "0:40"
+},
+"wend": {
+"kyle": "0:44",
+"matt": "0:23"
+},
+"zip": {
+"kyle": "0:04",
+"matt": "0:03",
+"mitch": "0:21"
+}
+},
+"_gaps": [
+{
+"day": "2026-12-04",
+"game": "Queens",
+"player": "mitch",
+"slug": "queens",
+"today": true
+},
+{
+"day": "2026-12-04",
+"game": "Mini Sudoku",
+"player": "mitch",
+"slug": "mini-sudoku",
+"today": true
+},
+{
+"day": "2026-12-04",
+"game": "Patches",
+"player": "mitch",
+"slug": "patches",
+"today": true
+},
+{
+"day": "2026-12-04",
+"game": "Wend",
+"player": "mitch",
+"slug": "wend",
+"today": true
+},
+{
+"day": "2026-12-04",
+"game": "Sumbreak",
+"player": "mitch",
+"slug": "sumbreak",
+"today": true
+}
+],
 "_self": {
 "2026-11-08": {
 "queens": [
