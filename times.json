@@ -4839,28 +4839,28 @@
 "game": "Queens",
 "player": "kyle",
 "slug": "queens",
-"today": true
+"today": false
 },
 {
 "day": "2026-12-05",
 "game": "Mini Sudoku",
 "player": "kyle",
 "slug": "mini-sudoku",
-"today": true
+"today": false
 },
 {
 "day": "2026-12-05",
 "game": "Wend",
 "player": "kyle",
 "slug": "wend",
-"today": true
+"today": false
 },
 {
 "day": "2026-12-05",
 "game": "Sumbreak",
 "player": "kyle",
 "slug": "sumbreak",
-"today": true
+"today": false
 }
 ],
 "_self": {
