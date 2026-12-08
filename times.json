@@ -4872,20 +4872,57 @@
 "mitch": "1:10"
 }
 },
+"2026-12-07": {
+"mini-sudoku": {
+"kyle": "0:38",
+"matt": "0:46",
+"mitch": "0:37"
+},
+"patches": {
+"kyle": "0:13",
+"matt": "0:12",
+"mitch": "0:13"
+},
+"queens": {
+"kyle": "0:21",
+"matt": "0:19",
+"mitch": "0:34"
+},
+"sumbreak": {
+"kyle": "0:03",
+"matt": "0:05",
+"mitch": "0:07"
+},
+"tango": {
+"kyle": "0:18",
+"matt": "0:20",
+"mitch": "0:26"
+},
+"wend": {
+"kyle": "0:24",
+"matt": "0:38",
+"mitch": "0:19"
+},
+"zip": {
+"kyle": "0:05",
+"matt": "0:10",
+"mitch": "0:05"
+}
+},
 "_gaps": [
 {
 "day": "2026-12-06",
 "game": "Queens",
 "player": "kyle",
 "slug": "queens",
-"today": true
+"today": false
 },
 {
 "day": "2026-12-06",
 "game": "Tango",
 "player": "kyle",
 "slug": "tango",
-"today": true
+"today": false
 }
 ],
 "_self": {
