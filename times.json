@@ -4984,6 +4984,16 @@
 }
 },
 "2026-12-10": {
+"mini-sudoku": {
+"kyle": "0:55",
+"matt": "4:00",
+"mitch": "1:20"
+},
+"patches": {
+"kyle": "0:28",
+"matt": "3:55",
+"mitch": "0:25"
+},
 "queens": {
 "kyle": "0:37",
 "matt": "0:40",
@@ -4991,12 +5001,18 @@
 },
 "sumbreak": {
 "kyle": "0:03",
-"matt": "0:08"
+"matt": "0:08",
+"mitch": "0:13"
 },
 "tango": {
 "kyle": "0:35",
 "matt": "0:18",
 "mitch": "0:25"
+},
+"wend": {
+"kyle": "0:18",
+"matt": "3:26",
+"mitch": "0:15"
 },
 "zip": {
 "kyle": "0:19",
@@ -5018,13 +5034,6 @@
 "player": "kyle",
 "slug": "tango",
 "today": false
-},
-{
-"day": "2026-12-10",
-"game": "Sumbreak",
-"player": "mitch",
-"slug": "sumbreak",
-"today": true
 }
 ],
 "_self": {
