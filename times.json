@@ -5138,7 +5138,8 @@
 },
 "patches": {
 "kyle": "0:09",
-"matt": "0:05"
+"matt": "0:05",
+"mitch": "0:14"
 },
 "queens": {
 "kyle": "0:16",
@@ -5147,7 +5148,8 @@
 },
 "sumbreak": {
 "kyle": "0:08",
-"matt": "0:06"
+"matt": "0:06",
+"mitch": "0:24"
 },
 "tango": {
 "kyle": "0:14",
@@ -5156,7 +5158,8 @@
 },
 "wend": {
 "kyle": "0:05",
-"matt": "0:11"
+"matt": "0:11",
+"mitch": "0:15"
 },
 "zip": {
 "kyle": "0:06",
@@ -5171,27 +5174,6 @@
 "player": "kyle",
 "slug": "tango",
 "today": false
-},
-{
-"day": "2026-12-14",
-"game": "Patches",
-"player": "mitch",
-"slug": "patches",
-"today": true
-},
-{
-"day": "2026-12-14",
-"game": "Wend",
-"player": "mitch",
-"slug": "wend",
-"today": true
-},
-{
-"day": "2026-12-14",
-"game": "Sumbreak",
-"player": "mitch",
-"slug": "sumbreak",
-"today": true
 }
 ],
 "_self": {
@@ -5208,6 +5190,17 @@
 "2026-11-15": {
 "queens": [
 "kyle"
+]
+},
+"2026-12-14": {
+"patches": [
+"mitch"
+],
+"sumbreak": [
+"mitch"
+],
+"wend": [
+"mitch"
 ]
 }
 }
