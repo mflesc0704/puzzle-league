@@ -5295,6 +5295,36 @@
 "mitch": "0:20"
 }
 },
+"2026-12-19": {
+"mini-sudoku": {
+"matt": "0:44",
+"mitch": "1:09"
+},
+"patches": {
+"matt": "0:18",
+"mitch": "0:18"
+},
+"queens": {
+"matt": "0:35",
+"mitch": "1:10"
+},
+"sumbreak": {
+"matt": "0:28",
+"mitch": "0:36"
+},
+"tango": {
+"matt": "0:23",
+"mitch": "1:00"
+},
+"wend": {
+"matt": "0:57",
+"mitch": "1:16"
+},
+"zip": {
+"matt": "0:29",
+"mitch": "0:28"
+}
+},
 "_gaps": [
 {
 "day": "2026-12-13",
