@@ -5325,15 +5325,7 @@
 "mitch": "0:28"
 }
 },
-"_gaps": [
-{
-"day": "2026-12-13",
-"game": "Tango",
-"player": "kyle",
-"slug": "tango",
-"today": false
-}
-],
+"_gaps": [],
 "_self": {
 "2026-11-08": {
 "queens": [
