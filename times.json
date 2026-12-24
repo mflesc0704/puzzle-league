@@ -5355,7 +5355,56 @@
 "mitch": "0:34"
 }
 },
-"_gaps": [],
+"2026-12-23": {
+"mini-sudoku": {
+"matt": "1:14",
+"mitch": "1:18"
+},
+"patches": {
+"matt": "0:15"
+},
+"queens": {
+"matt": "0:26",
+"mitch": "0:36"
+},
+"sumbreak": {
+"matt": "0:16"
+},
+"tango": {
+"matt": "0:26",
+"mitch": "0:34"
+},
+"wend": {
+"matt": "0:32"
+},
+"zip": {
+"matt": "0:05",
+"mitch": "0:08"
+}
+},
+"_gaps": [
+{
+"day": "2026-12-23",
+"game": "Patches",
+"player": "mitch",
+"slug": "patches",
+"today": true
+},
+{
+"day": "2026-12-23",
+"game": "Wend",
+"player": "mitch",
+"slug": "wend",
+"today": true
+},
+{
+"day": "2026-12-23",
+"game": "Sumbreak",
+"player": "mitch",
+"slug": "sumbreak",
+"today": true
+}
+],
 "_self": {
 "2026-11-08": {
 "queens": [
